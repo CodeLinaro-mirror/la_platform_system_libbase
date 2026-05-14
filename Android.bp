@@ -153,6 +153,7 @@ cc_library {
         "//apex_available:anyapex",
         "//apex_available:platform",
     ],
+    has_no_aidl_srcs: true,
 }
 
 cc_library_static {
