@@ -348,7 +348,7 @@ TEST(strings, EndsWithIgnoreCase_std_string) {
 TEST(strings, EndsWith_char) {
   ASSERT_FALSE(android::base::EndsWith("", 'o'));
   ASSERT_TRUE(android::base::EndsWith("foo", 'o'));
-  ASSERT_FALSE(android::base::EndsWith("foo", "f"));
+  ASSERT_FALSE(android::base::EndsWith("foo", 'f'));
 }
 
 TEST(strings, EqualsIgnoreCase) {
